@@ -353,7 +353,7 @@ def preview_rows(
 
 
 agent = agents.Agent(
-    model="mistral-large-latest",
+    model="mistral-medium-latest",
     name="data-analyst",
     instructions=(
         "You are a conversational data analyst. The user gives you a Google Drive link to a CSV "
